@@ -5,6 +5,7 @@ import LandingPage from "./pages/LandingPage";
 import LobbyPage from "./pages/LobbyPage";
 import JoinPage from "./pages/JoinPage";
 import GamePage from "./pages/GamePage";
+import IntakePage from "./pages/IntakePage";
 
 
 function App() {
@@ -16,6 +17,7 @@ function App() {
         <Route path="/join" element={<JoinPage />} />
         <Route path="/game" element={<GamePage />} />
         <Route path="/lobby" element={<LobbyPage />} />
+        <Route path="/intake" element={<IntakePage />} />
       </Routes>
     </Router>
   );
